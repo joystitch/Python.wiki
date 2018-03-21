@@ -53,5 +53,7 @@ print('There are {0:d} punctuation marks.'.format(j))
 [对齐说明符][符号说明符][最小宽度说明][.精度说明符][类型说明符]  
 
 **Examples:**  
+```
 print("Age:{0:<5d}, Height:{1:5.2f}".format(age,height))
 Age:21   , Height: 1.76
+```
