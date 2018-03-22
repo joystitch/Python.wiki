@@ -20,3 +20,8 @@
 `>>> blist= [1,2,'a',3,5]`  
 
 ### 序列自带的函数  
+sorted()
+append()
+extend()
+pop()
+
