@@ -11,6 +11,7 @@ start -- 下标起始位置。
 返回 enumerate(枚举) 对象。  
 
 ### Examples:  
+- 1 
 ```
 weekday  = ['Mon','Tue','Wed','Thur','Fri']
 weekend = ['Sat','Sun']
@@ -23,4 +24,12 @@ weekday.extend(weekend)
 # =============================================================================
 for i,j in enumerate(weekday):
     print(i+1, j)
+```
+- 2  
+```
+>>> season = ['Spring','Summer','Autumn','Winter']
+>>> list(enumerate(season))
+[(0, 'Spring'), (1, 'Summer'), (2, 'Autumn'), (3, 'Winter')]
+>>> list(enumerate(season, start=2))
+[(2, 'Spring'), (3, 'Summer'), (4, 'Autumn'), (5, 'Winter')]
 ```
