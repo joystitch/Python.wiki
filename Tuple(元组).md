@@ -39,3 +39,21 @@ Traceback (most recent call last):
   File "<stdin>", line 1, in <module>
 AttributeError: 'tuple' object has no attribute 'sort'
 ```
+
+- ### 元组的作用
+1. 在映射类型中当作键使用
+2. 函数的特殊类型参数
+3. 作为函数的特殊返回值  
+
+**可变长位置参数（元组）**  
+```
+def foo(args1, *argst):
+    print(args1)
+    print(argst)
+foo('hello','a','b','c')
+hello
+('a', 'b', 'c')
+```
+
+
+
