@@ -37,6 +37,7 @@ pop()
 
 ### 列表解析  
 --- 常用于修改列表
+
 ```
 [ expression for expr in sequence1
              for expr2 in sequence2
@@ -56,4 +57,10 @@ pop()
 [0, 1, 4, 9, 16, 25, 36, 49]
 >>> [(x+1,y+1) for x in range(2) for y in range(2)]
 [(1, 1), (1, 2), (2, 1), (2, 2)]
+```
+ ### 通过圆括号来创建生成器表达式  
+--- 动态创建列表，简单灵活有用
+```
+>>> sum(x for x in range(10))
+45
 ```
