@@ -25,3 +25,17 @@ Traceback (most recent call last):
   File "<stdin>", line 1, in <module>
 TypeError: 'tuple' object does not support item assignment
 ```
+
+- ### 元组与列表虽然相似，但是使用的方法和函数也会有所区别，因为元组不可变  
+```
+>>> a = (4,234,5,2)
+>>> sorted(a)
+[2, 4, 5, 234]
+>>>
+>>> a
+(4, 234, 5, 2)
+>>> a.sort()
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+AttributeError: 'tuple' object has no attribute 'sort'
+```
