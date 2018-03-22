@@ -35,3 +35,25 @@ pop()
 ['pear', 'apple', 'peach', 'pineapple']
 ```
 
+### 列表解析  
+--- 常用于修改列表
+```
+[ expression for expr in sequence1
+             for expr2 in sequence2
+             for exprN in sequenceN
+             if condition]
+
+```
+**Examples** 
+```
+>>> [x for x in range(10)]
+[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+>>> [x**2 for x in range(10)]
+[0, 1, 4, 9, 16, 25, 36, 49, 64, 81]
+>>> [x**2 for x in range(10) if x <3]
+[0, 1, 4]
+>>> [x**2 for x in range(10) if x**2 < 50]
+[0, 1, 4, 9, 16, 25, 36, 49]
+>>> [(x+1,y+1) for x in range(2) for y in range(2)]
+[(1, 1), (1, 2), (2, 1), (2, 2)]
+```
