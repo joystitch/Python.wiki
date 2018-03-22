@@ -23,5 +23,15 @@
 sorted()
 append()
 extend()
-pop()
+pop()  
+```
+>>> numList = [3,11,5,8,16,1]
+>>> fruitlist = ['apple','pear','peach','pineapple']
+>>> numList.sort(reverse = True)
+>>> numList
+[16, 11, 8, 5, 3, 1]
+>>> fruitlist.sort(key=len)
+>>> fruitlist
+['pear', 'apple', 'peach', 'pineapple']
+```
 
