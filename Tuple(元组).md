@@ -1,4 +1,4 @@
-### 元组用（）表示，列表用[]表示  
+ - ### 元组用（）表示，列表用[]表示  
 **Examples:**
 ```
 >>> 2014,
@@ -12,4 +12,16 @@
 3
 >>> Tuple1[1:]
 (2, 3)
+```  
+- ### 列表元素可以改变，元组元素不可以改变    
+```
+>>> alist = ['AXP', 'BA', 'CAT']
+>>> btuple = ('AXP', 'BA', 'CAT')
+>>> alist[0] = 'HA'
+>>> alist
+['HA', 'BA', 'CAT']
+>>> btuple[0] = 'HA'
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+TypeError: 'tuple' object does not support item assignment
 ```
