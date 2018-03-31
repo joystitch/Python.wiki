@@ -133,5 +133,16 @@ array([[1, 2],
        [3, 4],
        [5, 6]])
 
+bArray = np.array([1,3,7])
+
+cArray = np.array([3,5,8])
+
+np.vstack((bArray,cArray))
+Out[64]: 
+array([[1, 3, 7],
+       [3, 5, 8]])
+
+np.hstack((bArray,cArray))
+Out[65]: array([1, 3, 7, 3, 5, 8])
 
 ```
